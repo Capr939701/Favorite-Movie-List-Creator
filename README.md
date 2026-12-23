@@ -4,9 +4,9 @@ A single-page React web application for browsing popular movies, searching title
 
 ## Features
 
-- **Popular Movies & Search**: Fetch trending/popular movies and search by title using The Movie Database (TMDB) REST API (rontend/src/services/api.js).
-- **Favorites Management**: Save and remove favorite movies via React Context state (rontend/src/contexts/MovieContext.jsx) with a dedicated /favorites view.
-- **Client-Side Routing**: Navigation between Home and Favorites views powered by eact-router-dom.
+- **Popular Movies & Search**: Fetch trending/popular movies and search by title using The Movie Database (TMDB) REST API (`frontend/src/services/api.js`).
+- **Favorites Management**: Save and remove favorite movies via React Context state (`frontend/src/contexts/MovieContext.jsx`) with a dedicated `/favorites` view.
+- **Client-Side Routing**: Navigation between Home and Favorites views powered by `react-router-dom`.
 
 ## Tech Stack
 
@@ -39,8 +39,6 @@ npm install
 npm run dev
 ```
 
-Other available scripts inside rontend/:
-- 
-pm run build — build for production
-- 
-pm run lint — run ESLint checks
+Other available scripts inside `frontend/`:
+- `npm run build` — build for production
+- `npm run lint` — run ESLint checks
